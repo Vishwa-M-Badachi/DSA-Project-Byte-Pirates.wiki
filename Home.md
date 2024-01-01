@@ -1,8 +1,6 @@
 # Welcome to the DSA-Project wiki by Byte-Pirates !
 
-## Team Information
-
-### Byte Pirates
+## Byte-Pirates Team Info
 
 Sl. No.|Name|Roll No.|USN
 -- |-- | -- | -- 
